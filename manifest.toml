@@ -1,22 +1,22 @@
 [stable.x86_64-linux]
-version = "4.3.366"
-hash = "sha256-qh2Rm3TXIt69G9zWHhTmOf1EOZlN9eQzq5Ar0/QzR+4="
-url = "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.366-x86_64.AppImage"
+version = "4.3.386"
+hash = "sha256-CasUxyeQNBgBWiLn7lAHjImd+cqvhsSKkmtVY9iaWDc="
+url = "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.386-x86_64.AppImage"
 
 [stable.aarch64-linux]
-version = "4.3.366"
-hash = "sha256-08r0Pa0MTkkCAWETcYVUmnM8SLYRVSHIm0yUBzRIh4I="
-url = "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.366-arm64.AppImage"
+version = "4.3.386"
+hash = "sha256-x9YCQlVUcjtB1RGoQ612vhB9+eUX+erIcjlERI1+Ffg="
+url = "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.386-arm64.AppImage"
 
 [nightly.x86_64-linux]
-version = "4.3.369"
-hash = "sha256-vXmM3ZumsKR2iBld15sGurNRDZG4kDyXUZGlBwaEovs="
-url = "https://beeper-desktop.download.beeper.com/builds/Beeper-Nightly-4.3.369-x86_64.AppImage"
+version = "4.3.401"
+hash = "sha256-g8Z6Pdi9DYJvauuONtoylohWs6NTW5ATbhg89FG7OCw="
+url = "https://beeper-desktop.download.beeper.com/builds/Beeper-Nightly-4.3.401-x86_64.AppImage"
 
 [nightly.aarch64-linux]
-version = "4.3.369"
-hash = "sha256-HXGN5kG5yB3ZEKWYYIdAfM04NNvpPDqqIaFks6/NS9k="
-url = "https://beeper-desktop.download.beeper.com/builds/Beeper-Nightly-4.3.369-arm64.AppImage"
+version = "4.3.401"
+hash = "sha256-uV2KCp+8M+3YX8kuq8ZN/QhVTlkbIROOoKGJt+bxC98="
+url = "https://beeper-desktop.download.beeper.com/builds/Beeper-Nightly-4.3.401-arm64.AppImage"
 
 [beta.x86_64-linux]
 version = "0.90.1130.90.113-ab95d01"
